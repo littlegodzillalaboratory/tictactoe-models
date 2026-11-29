@@ -1,6 +1,7 @@
 ![Avatar](avatar.jpg)
 
 [![Build Status](https://github.com/littlegodzillalaboratory/wayang-tactics/actions/workflows/ci-workflow.yaml/badge.svg)](https://github.com/littlegodzillalaboratory/wayang-tactics/actions/workflows/ci-workflow.yaml)
+[![Security Status](https://snyk.io/test/github/littlegodzillalaboratory/tictactoe-policy/badge.svg)](https://snyk.io/test/github/littlegodzillalaboratory/tictactoe-policy)
 
 # TicTacToe Models
 
@@ -121,3 +122,10 @@ move = policy.choose_move([
     -1, 0, 0,
 ])
 ```
+
+## Colophon
+
+Related projects:
+
+* [Toetactic](https://github.com/littlegodzillalaboratory/toetactic) - A terminal Tic Tac Toe game where you can battle AI opponents
+* [TicTacToe Policy](https://github.com/littlegodzillalaboratory/tictactoe-policy) - Small PyTorch policy for configurable-size Tic-Tac-Toe boards
